@@ -1,8 +1,8 @@
 {
- "lastRunPT": "2026-12-18 01:01 PM PT",
- "trigger": "schedule",
- "runUrl": "https://github.com/PatelNicknp/tito-options-floor/actions/runs/50386432534",
- "nextRunPT": "2026-12-21 06:00 AM PT",
+ "lastRunPT": "2026-12-21 06:21 AM PT",
+ "trigger": "keeper",
+ "runUrl": "https://github.com/PatelNicknp/tito-options-floor/actions/runs/50819779471",
+ "nextRunPT": "2026-12-22 06:00 AM PT",
  "schedule": "US trading days about 6:00 AM PT; backup 6:40 AM PT and 9:00 AM PT if that day's data is still missing; a keeper makes up a dropped GitHub cron",
  "lastRunResult": "failed",
  "lastError": "US Stock Box stock list unavailable, so there is nothing to check.",
