@@ -1,7 +1,7 @@
 {
- "lastRunPT": "2026-12-29 12:40 PM PT",
+ "lastRunPT": "2026-12-29 01:02 PM PT",
  "trigger": "schedule",
- "runUrl": "https://github.com/PatelNicknp/tito-options-floor/actions/runs/52608172521",
+ "runUrl": "https://github.com/PatelNicknp/tito-options-floor/actions/runs/52612044062",
  "nextRunPT": "2026-12-30 06:00 AM PT",
  "schedule": "US trading days about 6:00 AM PT; backup 6:40 AM PT and 9:00 AM PT if that day's data is still missing; a keeper makes up a dropped GitHub cron",
  "lastRunResult": "failed",
